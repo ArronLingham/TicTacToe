@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from typing import Optional
 
-from .game import Board, other_player
+from .tictactoe.game import Board, other_player
 
 # A win/loss is scored relative to this base so that depth weighting never
 # changes the sign of the result (depth on a 3x3 board is at most 9).

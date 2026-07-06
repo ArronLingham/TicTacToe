@@ -16,8 +16,8 @@ from __future__ import annotations
 import tkinter as tk
 from tkinter import font as tkfont
 
-from .ai import best_move
-from .game import Board, EMPTY, PLAYER_O, PLAYER_X
+from .tictactoe.ai import best_move
+from .tictactoe.game import Board, EMPTY, PLAYER_O, PLAYER_X
 
 # Colours for the two marks and UI accents.
 COLOR_X = "#1565c0"      # blue
